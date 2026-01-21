@@ -1,0 +1,21 @@
+.dice {
+  border: black solid 3px;
+  animation-duration: 1s;
+}
+.dice:hover {
+  animation-name: roll;
+}
+
+body {
+  perspective: 1000px;
+}
+
+@keyframes roll {
+  0% {
+    transform: rotatex(0deg) rotateY(0deg);
+  }
+
+  100% {
+    transform: rotate(720deg) rotatey(720deg);
+  }
+}
