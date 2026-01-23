@@ -1,3 +1,11 @@
-const api = `https://api.api-ninjas.com/v2/quotes`;
+const dice = document.getElementById("dice");
 
-fetch(api).then((res) => console.log(res.json()));
+const roll = document.getElementById("roll");
+
+roll.addEventListener("click", () => {
+  dice.classList.add("click");
+
+  setTimeout(() => {
+    dice.classList.remove("click");
+  }, 300);
+});
