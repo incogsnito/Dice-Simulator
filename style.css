@@ -24,6 +24,7 @@ body {
 .dice {
   animation-duration: 1s;
   display: block;
+  margin-block-start: 1.5em;
 }
 
 .dice.click {
