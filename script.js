@@ -14,20 +14,23 @@ const diceImages = [
 ];
 
 roll.addEventListener("click", () => {
+  const index = Math.floor(Math.random() * diceImages.length); //grabs rand index position
+  const image = diceImages[index];
+  const rolledNumber = index + 1; //start index at one
+
   function diceRoll() {
     dice.classList.add("click");
-    let items = diceImages[Math.floor(Math.random() * diceImages.length)];
 
     setTimeout(() => {
       dice.classList.remove("click");
-      dice.src = items;
+      dice.src = image; //sets src to file at position
     }, 600);
   }
 
   function listHistory() {
     const list = document.createElement("li");
 
-    list.textContent = `You rolled a`;
+    list.textContent = `You rolled a ${rolledNumber}`;
 
     history.appendChild(list);
   }

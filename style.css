@@ -34,6 +34,11 @@ body {
   cursor: pointer;
 }
 
+ul {
+  list-style-type: none;
+  text-align: center;
+}
+
 @keyframes roll {
   0% {
     transform: rotatex(0deg) rotateY(0deg);
