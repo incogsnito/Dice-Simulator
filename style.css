@@ -4,6 +4,13 @@ body {
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.coontainer {
+  display: flex;
+  justify-content: center;
 }
 
 .dice {
@@ -13,6 +20,18 @@ body {
 
 .dice.click {
   animation-name: roll;
+}
+
+.roll {
+  font-size: inherit;
+  font-style: normal;
+  border: none;
+  color: white;
+  background: rgb(46, 95, 255);
+  margin-block-start: 2em;
+  border-radius: 10px;
+  padding: 0.75em 3em;
+  cursor: pointer;
 }
 
 @keyframes roll {

@@ -2,7 +2,10 @@ const dice = document.getElementById("dice");
 
 const roll = document.getElementById("roll");
 
+const history = document.querySelector(".rollhistory");
+
 const diceImages = [
+  "images/Dice-1.png",
   "images/Dice-2.png",
   "images/Dice-3.png",
   "images/Dice-4.png",
@@ -11,13 +14,25 @@ const diceImages = [
 ];
 
 roll.addEventListener("click", () => {
-  let items = diceImages[Math.floor(Math.random() * diceImages.length)];
+  function diceRoll() {
+    dice.classList.add("click");
+    let items = diceImages[Math.floor(Math.random() * diceImages.length)];
 
-  dice.classList.add("click");
+    setTimeout(() => {
+      dice.classList.remove("click");
+      dice.src = items;
+    }, 600);
+  }
 
-  dice.src = items;
+  function listHistory() {
+    const list = document.createElement("li");
 
-  setTimeout(() => {
-    dice.classList.remove("click");
-  }, 300);
+    list.textContent = `You rolled a`;
+
+    history.appendChild(list);
+  }
+
+  diceRoll();
+
+  listHistory();
 });
